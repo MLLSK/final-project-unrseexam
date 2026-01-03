@@ -1,0 +1,7 @@
+lstm_data資料夾中是每個抽藥動作的lstm模型
+
+split_multi_video.py 是偵測手碰到醫療器材 分割動作影片程式
+process.py 是將分割完的影片 送入lstm進行判別，並得出最高信心度的程式
+view.py 是將process.py執行完的結果進行視覺化的程式
+
+train4.zip 是yolov11的訓練資料夾
